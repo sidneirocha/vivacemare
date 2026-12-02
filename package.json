@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
+    "test:metadata": "node --test tests/metadata.test.mjs",
     "test:animation": "node --test tests/team-animation.test.mjs",
     "test:solutions": "node --test tests/solutions-interaction.test.mjs"
   },

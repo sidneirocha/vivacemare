@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
 import './globals.css';
 
-const siteUrl = 'https://hausart.github.io/vivacemare';
+const siteUrl = 'https://vivaceinvestimentos.com.br';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
     images: [`${siteUrl}/og-whatsapp-v3.jpg`],
   },
   icons: {
-    icon: `${siteUrl}/favicon.png`,
-    shortcut: `${siteUrl}/favicon.png`,
-    apple: `${siteUrl}/apple-touch-icon.png`,
+    icon: '/favicon.png',
+    shortcut: '/favicon.png',
+    apple: '/apple-touch-icon.png',
   },
 };
 
